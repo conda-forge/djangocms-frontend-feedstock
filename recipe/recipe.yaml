@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: djangocms-frontend
-  version: "2.5.3"
+  version: "2.5.4"
 
 package:
   name: ${{ name|lower }}
@@ -11,10 +11,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/d/djangocms-frontend/djangocms_frontend-${{ version }}.tar.gz
-  sha256: 45dea224f8ca78e9c50383191d8ce27a628c7772a6c14a9cdeb6328eb4f3d7af
+  sha256: 3001165b4a1a44277d401baff7a3da8eafec6bc6ef4749d1257839eb38473575
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
